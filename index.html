@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlantShop — Healthy Organic Food</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo">🌿 PlantShop</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#shop" class="nav-link">Shop</a></li>
+          <li><a href="#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-badge">100% Organic</div>
+        <h1 class="hero-title">Healthy<br />Organic<br /><em>Food</em></h1>
+        <p class="hero-sub">
+          Fresh from nature to your table — hand-picked, sustainably sourced,
+          and bursting with vitality.
+        </p>
+        <a href="#shop" class="btn-primary">Shop Now →</a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-blob"></div>
+        <div class="hero-emoji-cluster">
+          <span class="float-item fi-1">🥦</span>
+          <span class="float-item fi-2">🥑</span>
+          <span class="float-item fi-3">🍅</span>
+          <span class="float-item fi-4">🌿</span>
+          <span class="float-item fi-5">🥕</span>
+          <span class="float-item fi-6">🍋</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="about-text">
+          <span class="section-label">Who We Are</span>
+          <h2>Rooted in Nature,<br />Grown with Care</h2>
+          <p>
+            PlantShop was born from a simple belief: that what we eat shapes who
+            we are. We partner with local organic farmers to bring you the
+            freshest produce, free from pesticides and full of flavor.
+          </p>
+          <p>
+            Every product is quality-checked, seasonally sourced, and delivered
+            with love — because your health is our harvest.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <strong>200+</strong><span>Organic Products</span>
+            </div>
+            <div class="stat">
+              <strong>50+</strong><span>Farm Partners</span>
+            </div>
+            <div class="stat">
+              <strong>10K+</strong><span>Happy Customers</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="about-card ac1">
+            <span>🌱</span>
+            <h4>Farm Fresh</h4>
+            <p>Harvested at peak ripeness and delivered within 24 hours.</p>
+          </div>
+          <div class="about-card ac2">
+            <span>♻️</span>
+            <h4>Eco Packaging</h4>
+            <p>100% biodegradable materials, zero plastic waste.</p>
+          </div>
+          <div class="about-card ac3">
+            <span>🔬</span>
+            <h4>Lab Certified</h4>
+            <p>Every batch is tested for purity and nutrition.</p>
+          </div>
+          <div class="about-card ac4">
+            <span>🚚</span>
+            <h4>Fast Delivery</h4>
+            <p>Same-day delivery available in metro areas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP / PRODUCTS -->
+    <section class="shop" id="shop">
+      <div class="shop-header">
+        <span class="section-label">Fresh Picks</span>
+        <h2>Our Products</h2>
+        <p>Every item is seasonal, organic, and full of goodness.</p>
+      </div>
+
+      <!-- SEARCH BAR -->
+      <div class="search-bar-wrap">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search products… e.g. Broccoli, Avocado, Honey"
+          autocomplete="off"
+        />
+      </div>
+
+      <!-- PRODUCT GRID (populated by JS) -->
+      <div class="product-grid" id="productGrid"></div>
+
+      <!-- SEE MORE BUTTON -->
+      <div class="see-more-wrap" id="seeMoreWrap" style="display: none">
+        <button class="btn-see-more" id="seeMoreBtn">
+          See More Products ↓
+        </button>
+      </div>
+    </section>
+
+    <!-- PROMO BANNERS -->
+    <section class="promo-banners">
+      <div class="promo-card promo-green">
+        <div class="promo-text">
+          <span class="promo-tag">🌿 Certified Organic</span>
+          <h3>Organic Vegetables</h3>
+          <p>
+            Straight from certified organic farms — clean, fresh, nutrient-rich.
+          </p>
+          <a href="#shop" class="btn-white"
+            >Explore Now <i class="fas fa-arrow-right"></i
+          ></a>
+        </div>
+        <div class="promo-img-wrap">
+          <img src="./image/Organic-Vegetables.png" alt="Organic Vegetables" />
+        </div>
+      </div>
+      <div class="promo-card promo-cream">
+        <div class="promo-text">
+          <span class="promo-tag">✨ Superfoods</span>
+          <h3>Natural &amp; Healthy</h3>
+          <p>Superfoods and supplements for a vibrant, energised life.</p>
+          <a href="#shop" class="btn-dark"
+            >Discover <i class="fas fa-arrow-right"></i
+          ></a>
+        </div>
+        <div class="promo-img-wrap">
+          <img src="./image/Natural-Healthy.png" alt="Natural and Healthy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <span class="section-label">Get In Touch</span>
+          <h2>We'd Love to<br />Hear From You</h2>
+          <p>
+            Have questions about our products, delivery, or sourcing? Drop us a
+            message and our team will respond within 24 hours.
+          </p>
+          <div class="contact-details">
+            <div>📍 123 Green Lane, Phnom Penh</div>
+            <div>📧 hello@plantshop.com</div>
+            <div>📞 +855 12 345 678</div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Email Address" required />
+          <textarea placeholder="Your message..." rows="5" required></textarea>
+          <button type="submit" class="btn-primary">Send Message →</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo">🌿 PlantShop</div>
+          <p>
+            Nourishing bodies, nurturing the planet — one organic bite at a
+            time.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#shop">Vegetables</a></li>
+            <li><a href="#shop">Fruits</a></li>
+            <li><a href="#shop">Superfoods</a></li>
+            <li><a href="#shop">Honey &amp; Nuts</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Follow Us</h4>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PlantShop. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Your Cart 🛒</h3>
+        <button class="close-cart" id="closeCart">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty 🌱</p>
+      </div>
+      <div class="cart-footer" id="cartFooter" style="display: none">
+        <div class="cart-total">
+          Total: <strong id="cartTotal">$0.00</strong>
+        </div>
+        <button class="btn-primary" id="checkoutBtn" style="width: 100%">
+          Checkout →
+        </button>
+      </div>
+    </aside>
+
+    <!-- PRODUCT DETAIL MODAL -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="product-modal" id="productModal">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div class="modal-content" id="modalContent"></div>
+      </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
